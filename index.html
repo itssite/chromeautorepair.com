@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Auto Repair | Premium Madison Heights Service</title>
+    <style>
+        :root {
+            --navy: #0e1b2d;
+            --red: #cc1f1a;
+            --silver: #f1f5f9;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        * { box-sizing: border-box; transition: all 0.3s ease; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; background: #fff; }
+        
+        /* SEO Rule: No Paragraph Spacing */
+        p { margin: 0; padding: 0; line-height: 1.7; font-size: 16px; color: #4a5568; }
+
+        /* Navigation Style Header */
+        header { 
+            background: var(--navy); 
+            padding: 15px 0; 
+            text-align: center; 
+            position: sticky; top: 0; z-index: 1000;
+            border-bottom: 4px solid var(--red);
+        }
+        .logo { max-width: 220px; }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(14,27,45,0.9), rgba(14,27,45,0.8)), url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover; background-position: center;
+            color: white; padding: 120px 20px; text-align: center;
+        }
+        .hero h1 { font-size: 3.5rem; margin: 0; text-transform: uppercase; font-weight: 900; }
+        .hero p { color: #cbd5e1; font-size: 1.2rem; margin-top: 15px; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 60px 20px; }
+
+        /* Icon Grid Section */
+        .icon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: -80px; }
+        .icon-box { 
+            background: white; padding: 30px; text-align: center; border-radius: 15px; 
+            box-shadow: var(--shadow); border-top: 5px solid var(--red);
+        }
+        .icon-box svg { width: 50px; height: 50px; fill: var(--navy); margin-bottom: 15px; }
+        .icon-box h3 { margin: 10px 0; color: var(--navy); text-transform: uppercase; font-size: 1.1rem; }
+
+        /* Solid Sections */
+        .section { padding: 80px 0; }
+        .section-alt { background: var(--silver); }
+        
+        .flex-row { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .flex-row.reverse { flex-direction: row-reverse; }
+        .content-col { flex: 1; min-width: 300px; }
+        .img-col { flex: 1; min-width: 300px; position: relative; }
+        .img-col img { width: 100%; border-radius: 20px; box-shadow: var(--shadow); }
+
+        .tagline { color: var(--red); font-weight: bold; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 10px; }
+        h2 { font-size: 2.5rem; color: var(--navy); margin: 0 0 20px 0; line-height: 1.2; }
+
+        /* Feature List */
+        .feature-list { list-style: none; padding: 0; margin-top: 20px; }
+        .feature-list li { margin-bottom: 15px; display: flex; align-items: flex-start; gap: 10px; }
+        .feature-list li::before { content: "✓"; color: var(--red); font-weight: bold; font-size: 20px; }
+
+        /* Footer & NAP/MAP */
+        footer { background: var(--navy); color: white; padding: 80px 0 20px 0; }
+        .footer-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 50px; align-items: start; }
+        .nap-card { background: rgba(255,255,255,0.05); padding: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); }
+        .nap-card h3 { color: var(--red); font-size: 1.8rem; margin-bottom: 25px; border-bottom: 2px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
+        .nap-details a { color: white; text-decoration: none; }
+        .nap-details a:hover { color: var(--red); }
+        .map-box { border-radius: 20px; overflow: hidden; border: 5px solid rgba(255,255,255,0.1); height: 450px; }
+
+        .cta-button { 
+            display: inline-block; background: var(--red); color: white !important; 
+            padding: 15px 35px; border-radius: 50px; text-transform: uppercase; font-weight: bold; 
+            margin-top: 25px; text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .img-col { order: -1; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://cdn-ildnoil.nitrocdn.com/mKnpQIAEPsTdlynZoQLpQcLqLkDViXPq/assets/images/optimized/rev-0f078cf/chromeautorepair.com/wp-content/uploads/2020/02/logo_smaller.gif" alt="Chrome Auto Repair Logo" class="logo">
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Precision Engineered Care</h1>
+        <p>Central Virginia's Elite ASE-Certified Technical Facility</p>
+        <a href="tel:4342196443" class="cta-button">Speak with an Expert: (434) 219-6443</a>
+    </div>
+</section>
+
+<div class="container">
+    <div class="icon-grid">
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M12,7C13.1,7 14,7.9 14,9C14,10.1 13.1,11 12,11C10.9,11 10,10.1 10,9C10,7.9 10.9,7 12,7M12,13C13.33,13 16,13.67 16,15V16H8V15C8,13.67 10.67,13 12,13Z"/></svg>
+            <h3>ASE Certified</h3>
+            <p>National standards of technical excellence.</p>
+        </div>
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z"/></svg>
+            <h3>4.7 Star Rated</h3>
+            <p>Over 330 verified local reviews.</p>
+        </div>
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M21,16.5C21,16.88 20.79,17.21 20.47,17.38L12.57,21.82C12.41,21.94 12.21,22 12,22C11.79,22 11.59,21.94 11.43,21.82L3.53,17.38C3.21,17.21 3,16.88 3,16.5V7.5C3,7.12 3.21,6.79 3.53,6.62L11.43,2.18C11.59,2.06 11.79,2 12,2C12.21,2 12.41,2.06 12.57,2.18L20.47,6.62C20.79,6.79 21,7.12 21,7.5V16.5Z"/></svg>
+            <h3>Quality Parts</h3>
+            <p>Only OEM or superior components used.</p>
+        </div>
+    </div>
+</div>
+
+<section class="section">
+    <div class="container">
+        <div class="flex-row">
+            <div class="content-col">
+                <span class="tagline">Local Roots. Elite Service.</span>
+                <h2>The Central Virginia Roadway Connection</h2>
+                <p>For those of us who call Madison Heights and Lynchburg home, our vehicles are more than just transportation—they are our lifelines. Whether you’re commuting across the James River on the Monacan Bridge, heading up Route 29 for a weekend trip, or navigating the busy intersections near the River Ridge Mall, you need a vehicle that won't let you down. When you start searching for <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">Auto repair near me</a></strong>, you aren't just looking for a garage; you’re looking for a neighbor who understands the specific wear and tear that Central Virginia roads put on a car. That is exactly what <a href="https://chromeautorepair.com/">Chrome Auto Repair</a> offers at our 4998 S Amherst Hwy location. Built on a foundation of "integrity, quality workmanship, and customer-focused care," we’ve become the go-to destination for drivers who demand the best.</p>
+                <ul class="feature-list">
+                    <li>330+ Excellent Reviews</li>
+                    <li>Madison Heights Community Specialists</li>
+                    <li>Full-Service Technical Solutions</li>
+                </ul>
+            </div>
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Lynchburg Auto Care">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="flex-row reverse">
+            <div class="content-col">
+                <span class="tagline">Expertise You Can Count On</span>
+                <h2>The Expertise of an ASE-Certified Team</h2>
+                <p>In a world of big-box service centers and impersonal franchises, Chrome Auto Repair stands out by keeping things local and high-quality. Our reputation in the Amherst County and Lynchburg area is built on years of "professional experience." When you pull into our shop, you’re met by ASE-certified technicians. This certification isn't just a plaque on the wall; it’s a promise that the person working on your vehicle has met the highest national standards for automotive repair. For anyone seeking a <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">mechanic lynchburg</a></strong> specialist, this level of certification ensures that whether you drive a domestic truck or a sensitive European import, the diagnostics will be spot-on. Our technicians undergo rigorous ongoing training to stay current with the rapidly evolving computer systems found in modern hybrid and electric vehicles, ensuring that your automotive "brain" is as healthy as its mechanical heart.</p>
+            </div>
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="ASE Certified Mechanics">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-title" style="text-align:center; margin-bottom:50px;">
+            <span class="tagline">Tailored Services for the Lynchburg Commuter</span>
+            <h2>Keeping Central Virginia Moving</h2>
+        </div>
+        <div class="flex-row">
+            <div class="content-col">
+                <h3>Reliable Oil Changes</h3>
+                <p>Many of our customers commute between Madison Heights, Lynchburg, and even Charlottesville. If you’re searching for an <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">oil change near me</a></strong>, remember that not all oil changes are created equal. At Chrome Auto Repair, we don't just "swap the fluid." We perform a multi-point inspection to ensure your belts, hoses, and filters are ready for the long haul. Using "top quality parts" ensures your engine stays lubricated and efficient, protecting your investment for the hundreds of thousands of miles ahead. Our synthetic blend and full synthetic options are designed to withstand the extreme temperature fluctuations typical of the Virginia Piedmont region.</p>
+            </div>
+            <div class="content-col">
+                <h3>Brake Safety on Rolling Hills</h3>
+                <p>Lynchburg isn't called "The Hill City" for nothing. Navigating the steep inclines downtown puts significant stress on your braking system. If you hear a grinding noise or feel a vibration when slowing down, it’s vital to find <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">brakes near me</a></strong> before a minor pad replacement turns into an expensive rotor repair. Our brake service and repair team ensures your stopping power is crisp and reliable, providing peace of mind when you're descending local hills in heavy rain or snow. We utilize high-carbon rotors and ceramic pads for superior heat dissipation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="flex-row">
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&w=800&q=80" alt="Advanced Diagnostics">
+            </div>
+            <div class="content-col">
+                <span class="tagline">Advanced Specialized Solutions</span>
+                <h2>Transmission & Drivetrain Excellence</h2>
+                <p>We take pride in being a full-service facility. While some shops only want the "easy" jobs, Chrome Auto Repair thrives on solving complex automotive puzzles through "advanced diagnostics and major repairs." The transmission is the most complex component of your vehicle. Whether you have an automatic, manual, or CVT, our team provides "transmission repairs" that restore smooth shifting. In our hilly region, a slipping transmission isn't just an annoyance—it’s a safety hazard. We perform computerized shift-point analysis to ensure your vehicle is utilizing its power band effectively, reducing wear on the internal clutches and gears. Our "fuel system repair" services further ensure that your engine is receiving the precise amount of fuel it needs to maximize power and fuel economy.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="flex-row reverse">
+            <div class="content-col">
+                <span class="tagline">Modern Systems Mastery</span>
+                <h2>Engine Cooling and Electrical Diagnostics</h2>
+                <p>Virginia’s summer humidity is legendary. An "engine cooling system flush and repair" is the best way to ensure your car doesn't leave you stranded on the shoulder of the road in 95-degree heat. Is your "Check Engine" light staring back at you? Modern cars are equipped with dozens of sensors. Our "electrical diagnostics" and "starting and charging repair" services use the same high-level technology found at dealerships, but with the personal touch of a <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">mechanic near me</a></strong>. We find the root cause—whether it's a failing alternator, a bad battery, or a faulty oxygen sensor—rather than just "throwing parts" at the issue. Our comprehensive "air conditioning repair" ensures your cabin remains a sanctuary of comfort during the peak of July heat.</p>
+            </div>
+            <div class="img-col">
+                <img src="https://cdn-ildnoil.nitrocdn.com/mKnpQIAEPsTdlynZoQLpQcLqLkDViXPq/assets/images/optimized/rev-0f078cf/chromeautorepair.com/wp-content/uploads/elementor/thumbs/carrepair-img-2-qmsttxydog5tigjvnu5owxc9822yany0s4i57kibcy.jpg" alt="Car Electrical Systems">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <span class="tagline">The Value of Integrity</span>
+            <h2>Our Customer-Focused Philosophy</h2>
+            <p>Why do so many people bypass the big chains to find an <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6">Auto repair lynchburg</a></strong> expert at Chrome Auto Repair? It comes down to our "honest commitment of integrity." We believe in: Clear Communication (explaining the "why" behind every repair), Fair Pricing (no "upselling" on services you don't actually need), Quality Workmanship (we stand behind every turn of the wrench), and Community Respect. We know our customers are our neighbors at the grocery store and local parks. This philosophy extends to our "routine maintenance" approach, where we treat every vehicle as if our own family were riding in it. Our ASE-certified technicians provide "steering and suspension work" and "exhaust system repair" with a meticulous attention to detail that only a locally-owned specialist can provide.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="flex-row">
+            <div class="content-col">
+                <h2>Maintaining Your Vehicle’s Health</h2>
+                <p>Prevention is always cheaper than a cure. Beyond just the "big" repairs, we encourage all Madison Heights residents to stay on top of their "routine maintenance." We maintain digital records of your service history, making it easy to know exactly when your next service is due. Don't let a failed inspection or a loud muffler ruin your week. Our "exhaust system repair" services ensure your car runs quietly and efficiently, while our "state emissions inspection" expertise ensures you pass your Virginia requirements with flying colors. Whether it’s a simple "tire repair and replacement" or a complex project, we approach it with the same "professional experience." Our wheel alignment services utilize laser-guided precision to ensure your tires wear evenly, saving you money in the long run.</p>
+            </div>
+            <div class="img-col">
+                <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=800&q=80" alt="Tire and Alignment Service">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt" style="text-align:center;">
+    <div class="container">
+        <h2>Your Invitation to Better Auto Care</h2>
+        <p style="max-width: 700px; margin: 0 auto;">If you’re tired of the "vague estimates" and "delayed timelines" of other shops, it’s time to experience the difference at <strong>Chrome Auto Repair</strong>. We are proud to be the premier choice for automotive care in Lynchburg and Madison Heights.</p>
+        <a href="tel:4342196443" class="cta-button">Call (434) 219-6443 Today</a>
+    </div>
+</section>Engine Cooling
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="nap-card">
+                <h3>Chrome Auto Repair</h3>
+                <div class="nap-details">
+                    <p><strong>Address:</strong><br>
+                    <a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6" target="_blank">
+                        4998 S Amherst Hwy, <br>Madison Heights, VA 24572
+                    </a></p>
+                    <br>
+                    <p><strong>Phone (Click to Call):</strong><br>
+                    <a href="tel:4342196443">(434) 219-6443</a></p>
+                    <br>
+                    <p><strong>Official Website:</strong><br>
+                    <a href="https://chromeautorepair.com/" target="_blank">chromeautorepair.com</a></p>
+                    <br>
+                    <p><strong>Operating Hours:</strong><br>
+                    Mon - Thu: 8:00 AM – 5:30 PM<br>
+                    Fri: 8:00 AM – 12:00 PM<br>
+                    <em>Sat - Sun: Closed</em></p>
+                    <br>
+                    <p>Providing expert <strong><a href="https://maps.app.goo.gl/R8CshkWNUs7vYVEc6" style="color:var(--red)!important; font-weight:bold;">Auto repair near me</a></strong> for the Central VA community.</p>
+                </div>
+            </div>
+            <div class="map-box">
+                <iframe src="https://www.google.com/maps/d/embed?mid=1vjAZBN03vC5prZYrDsVeloSgE7iCgSI&ehbc=2E312F" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; font-size: 0.8rem; opacity: 0.7;">
+            © 2026 Chrome Auto Repair. All Rights Reserved. Engineered for Excellence.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
